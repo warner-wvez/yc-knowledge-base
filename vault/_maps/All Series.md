@@ -165,11 +165,13 @@ tags:
 - [[Building AI That Optimizes AI]] _(video)_
 - [[Building AI for the $650B Home Services Market]] _(video)_
 - [[Building Physical AI for the Industrial World]] _(video)_
+- [[Building the AI Platform for Enterprise Software Implementations]] _(video)_
 - [[Building the Agentic AI Platform for Hospitals]] _(video)_
 - [[Building the Safety Layer for AI Agents]] _(video)_
 - [[Centralize is the GPS for Enterprise Deals]] _(video)_
 - [[Commure- The AI Operating System for Healthcare|Commure: The AI Operating System for Healthcare]] _(video)_
 - [[Conductor is The Tool the Best Engineers Are Using Right Now]] _(video)_
+- [[Creating A New Universal Standard For Refueling Spacecraft]] _(video)_
 - [[David AI- Powering the Voice Era of AI|David AI: Powering the Voice Era of AI]] _(video)_
 - [[Emergent- The AI App Builder for Everyone|Emergent: The AI App Builder for Everyone]] _(video)_
 - [[Exa- Organizing the World’s Knowledge|Exa: Organizing the World’s Knowledge]] _(video)_
@@ -182,6 +184,7 @@ tags:
 - [[How Legora Went From YC to $100M ARR in 18 Months]] _(video)_
 - [[How Onebrief Is Fixing Military Planning With Software]] _(video)_
 - [[How Outset Turned AI Interviews Into a New Category]] _(video)_
+- [[How Solve Intelligence Is Building the Future of AI Patent Law]] _(video)_
 - [[How Warp Went From YC to a $60M Series B]] _(video)_
 - [[Infisical- The Open Source Security Stack|Infisical: The Open Source Security Stack]] _(video)_
 - [[Juicebox- AI Agents for the Hiring Process|Juicebox: AI Agents for the Hiring Process]] _(video)_
@@ -202,6 +205,7 @@ tags:
 - [[Sphere- The Global Tax Compliance Platform|Sphere: The Global Tax Compliance Platform]] _(video)_
 - [[Stop Wasting AI Tokens]] _(video)_
 - [[Tavus- The AI Human Platform|Tavus: The AI Human Platform]] _(video)_
+- [[Tennr is AI that Gets Patients Seen]] _(video)_
 - [[The AI Agents Helping Home Services Book More Jobs]] _(video)_
 - [[The AI Billing Stack for Healthcare]] _(video)_
 - [[The Data Layer for the Robot Economy]] _(video)_
@@ -229,6 +233,11 @@ tags:
 - [[On starting and scaling meal kit company Gobble]] _(video)_
 - [[Product and design process for remote teams]] _(video)_
 - [[Quantum computing with Chad Rigetti]] _(video)_
+
+## [[Full Stack]]
+
+- [[Conductor CEO Charlie Holtz Walks Us Through His AI Coding Setup]] _(video)_
+- [[We Built An AI Coworker At YC That You Can Use For Free]] _(video)_
 
 ## [[Fundraising and Equity]]
 
@@ -277,6 +286,7 @@ tags:
 
 - [[Building A Supersonic Plane Company From The Ground Up]] _(video)_
 - [[Fusion Energy Is Tech's Next Big Unlock]] _(video)_
+- [[How To Build A Jet Engine From Scratch]] _(video)_
 - [[Inside The Startup Building Reusable Rockets]] _(video)_
 - [[Inside The Startup Launching AI Into Space]] _(video)_
 - [[Inside The Startup Reinventing America’s Trillion Dollar Chemical Industry]] _(video)_
@@ -295,6 +305,7 @@ tags:
 - [[How To Build The Future- Parker Conrad|How To Build The Future: Parker Conrad]] _(video)_
 - [[How To Build The Future- Paul Graham & Amjad Masad|How To Build The Future: Paul Graham & Amjad Masad]] _(video)_
 - [[How To Build The Future- Sam Altman|How To Build The Future: Sam Altman]] _(video)_
+- [[How To Build The Future- Supabase|How To Build The Future: Supabase]] _(video)_
 - [[How To Build The Future- Tony Xu|How To Build The Future: Tony Xu]] _(video)_
 - [[How Zepto Became India’s Fastest Growing Startup]] _(video)_
 - [[How to Build the Future]] _(video)_
@@ -303,6 +314,7 @@ tags:
 - [[Mark Zuckerberg on building a startup]] _(video)_
 - [[On starting and scaling Dropbox (YC W07)]] _(video)_
 - [[On starting and scaling healthcare startup 23andMe]] _(video)_
+- [[Ramp’s Bet on the 100x Employee]] _(video)_
 - [[The Future Of Design With Figma's Dylan Field]] _(video)_
 - [[Vinod Khosla on How to Build the Future]] _(video)_
 
@@ -397,6 +409,7 @@ tags:
 - [[The Lightcone 2025 Forecast]] _(video)_
 - [[The Most AI-Pilled CEO We Know]] _(video)_
 - [[The Powerful Alternative To Fine-Tuning]] _(video)_
+- [[The Rise Of AI Coworkers]] _(video)_
 - [[The Truth About Building AI Startups Today -[Lightcone Podcast Ep. 1-]|The Truth About Building AI Startups Today \[Lightcone Podcast Ep. 1\]]] _(video)_
 - [[Tokenmaxxing- How Top Builders Use AI To Do The Work Of 400 Engineers|Tokenmaxxing: How Top Builders Use AI To Do The Work Of 400 Engineers]] _(video)_
 - [[Unpopular Ideas That Became Billion-Dollar Businesses]] _(video)_
@@ -548,6 +561,7 @@ tags:
 - [[Paul Buchheit, Creator of Gmail]] _(article)_
 - [[Paul Graham, Co-Founder of Y Combinator and Viaweb]] _(article)_
 - [[Steve Huffman, Co-Founder & CEO of Reddit]] _(article)_
+- [[The Whistleblower Who Took on Theranos]] _(video)_
 - [[Tony Xu, Co-Founder & CEO of Doordash]] _(article)_
 - [[Tracy Young, Co-Founder & CEO of PlanGrid]] _(article)_
 - [[Trevor Blackwell, Co-founder Y Combinator; Founder, Anybots]] _(article)_

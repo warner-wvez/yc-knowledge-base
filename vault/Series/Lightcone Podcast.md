@@ -8,7 +8,7 @@ tags:
 
 # Lightcone Podcast
 
-Entries in this series: **53**
+Entries in this series: **54**
 
 - [[10 People + AI = Billion Dollar Company-|10 People + AI = Billion Dollar Company?]] _(video)_
 - [[2024’s Biggest Startup Trends]] _(video)_
@@ -50,6 +50,7 @@ Entries in this series: **53**
 - [[The Lightcone 2025 Forecast]] _(video)_
 - [[The Most AI-Pilled CEO We Know]] _(video)_
 - [[The Powerful Alternative To Fine-Tuning]] _(video)_
+- [[The Rise Of AI Coworkers]] _(video)_
 - [[The Truth About Building AI Startups Today -[Lightcone Podcast Ep. 1-]|The Truth About Building AI Startups Today \[Lightcone Podcast Ep. 1\]]] _(video)_
 - [[Tokenmaxxing- How Top Builders Use AI To Do The Work Of 400 Engineers|Tokenmaxxing: How Top Builders Use AI To Do The Work Of 400 Engineers]] _(video)_
 - [[Unpopular Ideas That Became Billion-Dollar Businesses]] _(video)_

@@ -8,7 +8,7 @@ tags:
 
 # The Social Radars
 
-YC Library entries: **20**
+YC Library entries: **21**
 
 ## Talks and Essays
 
@@ -28,6 +28,7 @@ YC Library entries: **20**
 - [[Paul Buchheit, Creator of Gmail]] _(article)_
 - [[Paul Graham, Co-Founder of Y Combinator and Viaweb]] _(article)_
 - [[Steve Huffman, Co-Founder & CEO of Reddit]] _(article)_
+- [[The Whistleblower Who Took on Theranos]] _(video)_
 - [[Tony Xu, Co-Founder & CEO of Doordash]] _(article)_
 - [[Tracy Young, Co-Founder & CEO of PlanGrid]] _(article)_
 - [[Trevor Blackwell, Co-founder Y Combinator; Founder, Anybots]] _(article)_

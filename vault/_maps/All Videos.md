@@ -58,6 +58,7 @@ tags:
 - [[Building Physical AI for the Industrial World]] 📝
 - [[Building product]] 📝
 - [[Building the Agentic AI Platform for Hospitals]] 📝
+- [[Building the AI Platform for Enterprise Software Implementations]] 📝
 - [[Building the Safety Layer for AI Agents]] 📝
 - [[Building The World's Best Image Diffusion Model]] 📝
 - [[Centralize is the GPS for Enterprise Deals]] 📝
@@ -67,10 +68,12 @@ tags:
 - [[Co-Founder Equity Mistakes to Avoid]] 📝
 - [[Common Mistakes With Vibe Coded Websites]] 📝
 - [[Commure- The AI Operating System for Healthcare|Commure: The AI Operating System for Healthcare]] 📝
+- [[Conductor CEO Charlie Holtz Walks Us Through His AI Coding Setup]] 📝
 - [[Conductor is The Tool the Best Engineers Are Using Right Now]] 📝
 - [[Consume information that encourages you to do more]] 📝
 - [[Consumer is back, What’s getting funded now, The vibes immaculate -[Lightcone Podcast Ep. 6-]|Consumer is back, What’s getting funded now, The vibes immaculate \[Lightcone Podcast Ep. 6\]]] 📝
 - [[Consumer Startup Metrics]] 📝
+- [[Creating A New Universal Standard For Refueling Spacecraft]] 📝
 - [[Creating good company culture (and sticking to it)]] 📝
 - [[Critiquing AI startup websites with YC President Garry Tan]] 📝
 - [[Critiquing startup websites with Instacart's first designer, Zain Ali]] 📝
@@ -206,6 +209,7 @@ tags:
 - [[How pitching investors is different than pitching customers]] 📝
 - [[How psychedelics will change society for the better]] 📝
 - [[How Scaling Laws Will Determine AI's Future]] 📝
+- [[How Solve Intelligence Is Building the Future of AI Patent Law]] 📝
 - [[How startup fundraising works]] 📝
 - [[How Stripe Built Their New Website]] 📝
 - [[How Supabase Became One Of The Fastest Growing DevTool Companies In The World]] 📝
@@ -213,6 +217,7 @@ tags:
 - [[How This 25-Year-Old Built A $675M Legal AI Startup (With No Legal Experience)]] 📝
 - [[How to apply and succeed at Y Combinator]] 📝
 - [[How to apply and succeed at YC]] 📝
+- [[How To Build A Jet Engine From Scratch]] 📝
 - [[How to build a product with Reddit's Steve Huffman and Twitch's Emmett Shear]] 📝
 - [[How to build a product with WhatsApp co-founder Jan Koum]] 📝
 - [[How to Build a Self-Improving Company with AI]] 📝
@@ -229,6 +234,7 @@ tags:
 - [[How To Build The Future- Parker Conrad|How To Build The Future: Parker Conrad]] 📝
 - [[How To Build The Future- Paul Graham & Amjad Masad|How To Build The Future: Paul Graham & Amjad Masad]] 📝
 - [[How To Build The Future- Sam Altman|How To Build The Future: Sam Altman]] 📝
+- [[How To Build The Future- Supabase|How To Build The Future: Supabase]] 📝
 - [[How To Build The Future- Tony Xu|How To Build The Future: Tony Xu]] 📝
 - [[How to calculate burn rate, runway, and growth rate]] 📝
 - [[How to choose a metric and set your KPI]] 📝
@@ -377,6 +383,7 @@ tags:
 - [[Product Advice for Hardware Founders]] 📝
 - [[Product and design process for remote teams]] 📝
 - [[Quantum computing with Chad Rigetti]] 📝
+- [[Ramp’s Bet on the 100x Employee]] 📝
 - [[Rebuilding Customer Support for the AI Era]] 📝
 - [[Recall.ai- Unlocking the World’s Conversations|Recall.ai: Unlocking the World’s Conversations]] 📝
 - [[Recursion Is The Next Scaling Law In AI]] 📝
@@ -419,6 +426,7 @@ tags:
 - [[Susan Kare- Designing Icons & Graphics For the Original Mac|Susan Kare: Designing Icons & Graphics For the Original Mac]] 📝
 - [[Tarpit Ideas- The Sequel|Tarpit Ideas: The Sequel]] 📝
 - [[Tavus- The AI Human Platform|Tavus: The AI Human Platform]] 📝
+- [[Tennr is AI that Gets Patients Seen]] 📝
 - [[The $1B Company Fixing AI’s Software Bottleneck]] 📝
 - [[The 10 Lines of Code Behind AI Image Gen]] 📝
 - [[The 10 Trillion Parameter AI Model With 300 IQ]] 📝
@@ -459,6 +467,7 @@ tags:
 - [[The Q-A Layer for the AI Coding Era|The Q/A Layer for the AI Coding Era]] 📝
 - [[The real product-market fit]] 📝
 - [[The Right (And Wrong) Way To Spend Money At Your Startup]] 📝
+- [[The Rise Of AI Coworkers]] 📝
 - [[The Sales Playbook for Founders]] 📝
 - [[The Secrets of Y Combinator’s Early Success (with YC Co-Founder Jessica Livingston)]] 📝
 - [[The Startup Powering Billions In Trades Every Day]] 📝
@@ -467,6 +476,7 @@ tags:
 - [[The Truth About Building AI Startups Today -[Lightcone Podcast Ep. 1-]|The Truth About Building AI Startups Today \[Lightcone Podcast Ep. 1\]]] 📝
 - [[The Untold Stories of Y Combinator with Co-Founder Jessica Livingston]] 📝
 - [[The Voice AI Platform Powering a Billion Calls a Year]] 📝
+- [[The Whistleblower Who Took on Theranos]] 📝
 - [[The World's First Commercial Mobile Carbon Capture Device]] 📝
 - [[The World’s Largest Electric Aircraft Just Flew]] 📝
 - [[This $1.5 Trillion Industry Still Runs on Paper and Fax Machines]] 📝
@@ -490,6 +500,7 @@ tags:
 - [[Vibe Coding Is The Future]] 📝
 - [[Vinod Khosla on How to Build the Future]] 📝
 - [[Waymo Co-CEO Dmitri Dolgov- The Demo Is Only 1% Of The Work|Waymo Co-CEO Dmitri Dolgov: The Demo Is Only 1% Of The Work]] 📝
+- [[We Built An AI Coworker At YC That You Can Use For Free]] 📝
 - [[Weave (W14) is Going Public]] 📝
 - [[What Actually Makes A Startup Durable]] 📝
 - [[What Big Tech Missed And How Startups Can Still Win]] 📝

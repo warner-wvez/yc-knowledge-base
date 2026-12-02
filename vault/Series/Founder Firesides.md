@@ -8,7 +8,7 @@ tags:
 
 # Founder Firesides
 
-Entries in this series: **67**
+Entries in this series: **71**
 
 - [[AI Agents That Banks Can Trust]] _(video)_
 - [[AI Trade School for Healthcare]] _(video)_
@@ -21,11 +21,13 @@ Entries in this series: **67**
 - [[Building AI That Optimizes AI]] _(video)_
 - [[Building AI for the $650B Home Services Market]] _(video)_
 - [[Building Physical AI for the Industrial World]] _(video)_
+- [[Building the AI Platform for Enterprise Software Implementations]] _(video)_
 - [[Building the Agentic AI Platform for Hospitals]] _(video)_
 - [[Building the Safety Layer for AI Agents]] _(video)_
 - [[Centralize is the GPS for Enterprise Deals]] _(video)_
 - [[Commure- The AI Operating System for Healthcare|Commure: The AI Operating System for Healthcare]] _(video)_
 - [[Conductor is The Tool the Best Engineers Are Using Right Now]] _(video)_
+- [[Creating A New Universal Standard For Refueling Spacecraft]] _(video)_
 - [[David AI- Powering the Voice Era of AI|David AI: Powering the Voice Era of AI]] _(video)_
 - [[Emergent- The AI App Builder for Everyone|Emergent: The AI App Builder for Everyone]] _(video)_
 - [[Exa- Organizing the World’s Knowledge|Exa: Organizing the World’s Knowledge]] _(video)_
@@ -38,6 +40,7 @@ Entries in this series: **67**
 - [[How Legora Went From YC to $100M ARR in 18 Months]] _(video)_
 - [[How Onebrief Is Fixing Military Planning With Software]] _(video)_
 - [[How Outset Turned AI Interviews Into a New Category]] _(video)_
+- [[How Solve Intelligence Is Building the Future of AI Patent Law]] _(video)_
 - [[How Warp Went From YC to a $60M Series B]] _(video)_
 - [[Infisical- The Open Source Security Stack|Infisical: The Open Source Security Stack]] _(video)_
 - [[Juicebox- AI Agents for the Hiring Process|Juicebox: AI Agents for the Hiring Process]] _(video)_
@@ -58,6 +61,7 @@ Entries in this series: **67**
 - [[Sphere- The Global Tax Compliance Platform|Sphere: The Global Tax Compliance Platform]] _(video)_
 - [[Stop Wasting AI Tokens]] _(video)_
 - [[Tavus- The AI Human Platform|Tavus: The AI Human Platform]] _(video)_
+- [[Tennr is AI that Gets Patients Seen]] _(video)_
 - [[The AI Agents Helping Home Services Book More Jobs]] _(video)_
 - [[The AI Billing Stack for Healthcare]] _(video)_
 - [[The Data Layer for the Robot Economy]] _(video)_

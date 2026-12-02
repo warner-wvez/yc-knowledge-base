@@ -8,7 +8,7 @@ tags:
 
 # Y Combinator
 
-YC Library entries: **229**
+YC Library entries: **239**
 
 ## Talks and Essays
 
@@ -47,6 +47,7 @@ YC Library entries: **229**
 - [[Building AI for the $650B Home Services Market]] _(video)_
 - [[Building Physical AI for the Industrial World]] _(video)_
 - [[Building The World's Best Image Diffusion Model]] _(video)_
+- [[Building the AI Platform for Enterprise Software Implementations]] _(video)_
 - [[Building the Agentic AI Platform for Hospitals]] _(video)_
 - [[Building the Safety Layer for AI Agents]] _(video)_
 - [[Centralize is the GPS for Enterprise Deals]] _(video)_
@@ -54,8 +55,10 @@ YC Library entries: **229**
 - [[Chelsea Finn- This is the State of the Art in Robotics|Chelsea Finn: This is the State of the Art in Robotics]] _(video)_
 - [[Circleback CEO Ali Haghani- Why Your Company Should Be Recording More Meetings|Circleback CEO Ali Haghani: Why Your Company Should Be Recording More Meetings]] _(video)_
 - [[Commure- The AI Operating System for Healthcare|Commure: The AI Operating System for Healthcare]] _(video)_
+- [[Conductor CEO Charlie Holtz Walks Us Through His AI Coding Setup]] _(video)_
 - [[Conductor is The Tool the Best Engineers Are Using Right Now]] _(video)_
 - [[Consumer is back, What’s getting funded now, The vibes immaculate -[Lightcone Podcast Ep. 6-]|Consumer is back, What’s getting funded now, The vibes immaculate \[Lightcone Podcast Ep. 6\]]] _(video)_
+- [[Creating A New Universal Standard For Refueling Spacecraft]] _(video)_
 - [[David AI- Powering the Voice Era of AI|David AI: Powering the Voice Era of AI]] _(video)_
 - [[Elon Musk- Digital Superintelligence, Multiplanetary Life, How to Be Useful|Elon Musk: Digital Superintelligence, Multiplanetary Life, How to Be Useful]] _(video)_
 - [[Emergent- How Six Months of Tinkering Led To A $100M ARR Company|Emergent: How Six Months of Tinkering Led To A $100M ARR Company]] _(video)_
@@ -91,10 +94,13 @@ YC Library entries: **229**
 - [[How Onebrief Is Fixing Military Planning With Software]] _(video)_
 - [[How Outset Turned AI Interviews Into a New Category]] _(video)_
 - [[How Photoroom Trained Themselves To Dream Bigger]] _(video)_
+- [[How Solve Intelligence Is Building the Future of AI Patent Law]] _(video)_
 - [[How Supabase Became One Of The Fastest Growing DevTool Companies In The World]] _(video)_
 - [[How This 25-Year-Old Built A $675M Legal AI Startup (With No Legal Experience)]] _(video)_
+- [[How To Build A Jet Engine From Scratch]] _(video)_
 - [[How To Build A Truly Abundant Future]] _(video)_
 - [[How To Build The Future- Paul Graham & Amjad Masad|How To Build The Future: Paul Graham & Amjad Masad]] _(video)_
+- [[How To Build The Future- Supabase|How To Build The Future: Supabase]] _(video)_
 - [[How To Design In The Agent Era]] _(video)_
 - [[How To Get AI Startup Ideas]] _(video)_
 - [[How To Get The Most Out Of Coding Agents]] _(video)_
@@ -148,6 +154,7 @@ YC Library entries: **229**
 - [[Parahelp- The End-to-End AI Support Agent|Parahelp: The End-to-End AI Support Agent]] _(video)_
 - [[Paul Graham, Live from Stockholm]] _(video)_
 - [[Peter Steinberger- -Fun Is Velocity-|Peter Steinberger: "Fun Is Velocity"]] _(video)_
+- [[Ramp’s Bet on the 100x Employee]] _(video)_
 - [[Rebuilding Customer Support for the AI Era]] _(video)_
 - [[Recall.ai- Unlocking the World’s Conversations|Recall.ai: Unlocking the World’s Conversations]] _(video)_
 - [[Recursion Is The Next Scaling Law In AI]] _(video)_
@@ -170,6 +177,7 @@ YC Library entries: **229**
 - [[Stop Wasting AI Tokens]] _(video)_
 - [[Susan Kare- Designing Icons & Graphics For the Original Mac|Susan Kare: Designing Icons & Graphics For the Original Mac]] _(video)_
 - [[Tavus- The AI Human Platform|Tavus: The AI Human Platform]] _(video)_
+- [[Tennr is AI that Gets Patients Seen]] _(video)_
 - [[The $1B Company Fixing AI’s Software Bottleneck]] _(video)_
 - [[The 10 Lines of Code Behind AI Image Gen]] _(video)_
 - [[The 10 Trillion Parameter AI Model With 300 IQ]] _(video)_
@@ -194,6 +202,7 @@ YC Library entries: **229**
 - [[The Powerful Alternative To Fine-Tuning]] _(video)_
 - [[The Q-A Layer for the AI Coding Era|The Q/A Layer for the AI Coding Era]] _(video)_
 - [[The Right (And Wrong) Way To Spend Money At Your Startup]] _(video)_
+- [[The Rise Of AI Coworkers]] _(video)_
 - [[The Startup Powering Billions In Trades Every Day]] _(video)_
 - [[The State of Startups in 2026]] _(video)_
 - [[The Training Ground for AI Knowledge Workers]] _(video)_
@@ -215,6 +224,7 @@ YC Library entries: **229**
 - [[Vertical AI Agents Could Be 10X Bigger Than SaaS]] _(video)_
 - [[Vibe Coding Is The Future]] _(video)_
 - [[Waymo Co-CEO Dmitri Dolgov- The Demo Is Only 1% Of The Work|Waymo Co-CEO Dmitri Dolgov: The Demo Is Only 1% Of The Work]] _(video)_
+- [[We Built An AI Coworker At YC That You Can Use For Free]] _(video)_
 - [[What Actually Makes A Startup Durable]] _(video)_
 - [[What Big Tech Missed And How Startups Can Still Win]] _(video)_
 - [[What Founders Have To Unlearn To Become Great CEOs]] _(video)_

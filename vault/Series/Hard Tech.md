@@ -8,10 +8,11 @@ tags:
 
 # Hard Tech
 
-Entries in this series: **9**
+Entries in this series: **10**
 
 - [[Building A Supersonic Plane Company From The Ground Up]] _(video)_
 - [[Fusion Energy Is Tech's Next Big Unlock]] _(video)_
+- [[How To Build A Jet Engine From Scratch]] _(video)_
 - [[Inside The Startup Building Reusable Rockets]] _(video)_
 - [[Inside The Startup Launching AI Into Space]] _(video)_
 - [[Inside The Startup Reinventing America’s Trillion Dollar Chemical Industry]] _(video)_
